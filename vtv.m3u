@@ -1,0 +1,714 @@
+#EXTM3U
+#EXTINF:0, VTV3
+http://42.1.99.192:8080/live/vtv3.flv
+#EXTINF:0, VTV6
+http://42.1.99.192:8080/live/vtv6.flv
+#EXTINF:0, VTV9
+http://42.1.99.192:8080/live/vtv9.flv
+#EXTINF:0, VTV10
+http://42.1.99.192:8080/live/vtv10.flv
+#EXTINF:0,Nino Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+https://byvn.net/ninochannel
+#EXTINF:28,SGLive
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+https://sgclient.duckdns.org/source/twitch.m3u8?channel=devonlynino
+#EXTINF:0,Sky Sport F1
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1149423&extension=ts&play_token=1jkVQWGCqc
+#EXTINF:0,Sky Sport Tennis
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1149433&extension=ts&play_token=Y1kv3yxPS8
+#EXTINF:0,Canal+ Sport
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=958758&extension=ts&play_token=MskDtCSrpn
+#EXTINF:0,TNT Sports 1 4Mbps for 4G
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=894977&extension=ts&play_token=W2HvDO5iES
+#EXTINF:0,TNT Sports 2 4Mbps for 4G
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1091517&extension=ts&play_token=zKzxFKTNmb
+#EXTINF:0,TNT Sports 3 4Mbps for 4G
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=894979&extension=ts&play_token=RLLwKaJKqY
+#EXTINF:0,TNT Sports 4 4Mbps for 4G
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=894980&extension=ts&play_token=4ofwEIdTU4
+#EXTINF:0, Canal+ Foot
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941405&extension=ts&play_token=ODWyLygMWo
+#EXTINF:0, CANAL+ LIVE 1
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941442&extension=ts&play_token=6sw55uPREH
+#EXTINF:0, CANAL+ LIVE 2
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941443&extension=ts&play_token=BO2CiGVxUy
+#EXTINF:0, CANAL+ LIVE 3
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941444&extension=ts&play_token=lWRMv4h4G6
+#EXTINF:0, CANAL+ LIVE 4
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941444&extension=ts&play_token=T8Adfmt7Vu
+#EXTINF:0, CANAL+ LIVE 5
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941446&extension=ts&play_token=onKUvLJ1FX
+#EXTINF:0, CANAL+ LIVE 6
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941447&extension=ts&play_token=VmOfMyrDfy
+#EXTINF:0, CANAL+ LIVE 7
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941449&extension=ts&play_token=uUpqkgtfue
+#EXTINF:0, CANAL+ LIVE 8
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941468&extension=ts&play_token=oLegwjYDD5
+#EXTINF:0, CANAL+ LIVE 9
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=941470&extension=ts&play_token=10cpSzSEsB
+#EXTINF:0, CANAL+ LIVE 10
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941470&extension=ts&play_token=2SQs9dSZmM
+#EXTINF:0, CANAL+ LIVE 11
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941471&extension=ts&play_token=ReuCTADsrG
+#EXTINF:0, CANAL+ LIVE 12
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=941472&extension=ts&play_token=3EM8alU2An
+#EXTINF:0, CANAL+ LIVE 13
+http://globalgnet.live:80/play/live.php?mac=00:1A:79:17:02:32&stream=1640362&extension=ts&play_token=eKXkvS11ah
+#EXTINF:0, CANAL+ LIVE 14
+http://globalgnet.live:80/play/live.php?mac=00:1A:79:17:02:32&stream=1640363&extension=ts&play_token=3BQG0zEPez
+#EXTINF:0, CANAL+ LIVE 15
+http://globalgnet.live:80/play/live.php?mac=00:1A:79:17:02:32&stream=2024892&extension=ts&play_token=LxmA0OO6vP
+#EXTINF:0, CANAL+ LIVE 16
+http://globalgnet.live:80/play/live.php?mac=00:1A:79:17:02:32&stream=2024891&extension=ts&play_token=VqWp1NAPWy
+#EXTINF:0, MUTV
+http://globalgnet.live:80/play/live.php?mac=00:1A:79:17:02:32&stream=79284&extension=ts&play_token=BehiqjFJMV
+#EXTINF:0, Polsat Sport 1
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1729162&extension=ts&play_token=9JXfYd9pyq
+#EXTINF:0, Polsat Sport 2
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1729164&extension=ts&play_token=vFbihF9Rmr
+#EXTINF:0, Polsat Sport 3
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1729168&extension=ts&play_token=ThvjYQPppG
+#EXTINF:0, Max Sport 1 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=228727&extension=ts&play_token=mwh0b4DmEo
+#EXTINF:0, Max Sport 2 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=228726&extension=ts&play_token=1WFblY6SIm
+#EXTINF:0, Max Sport 4 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=228724&extension=ts&play_token=TJrfSv76Xi
+#EXTINF:0, Eurosport 1
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=933004&extension=ts&play_token=jtuDUMdLno
+#EXTINF:0, Eurosport 2
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=933003&extension=ts&play_token=OIqiUqIbWW
+#EXTINF:0, Tyc Sport Argentina
+http://globalgnet.live:80/play/live.php?mac=00:1A:79:17:02:32&stream=45324&extension=ts&play_token=SfaCdXaCHh%09
+#EXTINF:0, TVB VIhttps://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8
+#EXTINF:0, https://s6.kkphimplayer6.com/20250811/miyJKDrj/3500kb/hls/index.m3u8
+#EXTINF:0, Làm Giàu Vhttps://s4.phim1280.tv/20250323/KmdatGKe/3000kb/hls/index.m3u8
+#EXTINF:0, Doraemon Movie 44: Nobita và cuhttps://s6.kkphimplayer6.com/20250827/JfkCJsGc/3500kb/hls/index.m3u8
+#EXTINF:0, Ngày Xhttps://s6.kkphimplayer6.com/20250901/w8LN0LND/3500kb/hls/index.m3u8
+#EXTINF:0, Bhttps://s6.kkphimplayer6.com/20250901/2RZvePPZ/3500kb/hls/index.m3u8
+#EXTINF:0, Mhttps://s6.kkphimplayer6.com/20250918/48nrktLm/3500kb/hls/index.m3u8
+#EXTINF:0, Thám Thttps://s6.kkphimplayer6.com/20251010/86AEDncn/3500kb/hls/index.m3u8
+#EXTINF:0, Mhttps://vip.opstream90.com/20251118/17952_7bf57028/3000k/hls/mixed.m3u8
+#EXTINF:0, Conan Movie 28 - Dhttps://vodcdn.fptplay.net/POVOD/encoded/2025/12/28/thamtulungdanhconanduanhcuadocnhan-detectiveconanoneeyedflashback-2025-dolby-mav-bb8d776e6f35fe41/H264/stream.mpd?st=8PSyksBMiL_tvRpq4B3-eg&expires=1767859023
+#EXTINF:0, Mang Mhttps://vip.opstream90.com/20251129/18758_e33bdf72/3000k/hls/mixed.m3u8
+#EXTINF:0, Trái Tim Què Quhttps://s6.kkphimplayer6.com/20251228/0HQf0tP2/3500kb/hls/index.m3u8
+#EXTINF:0, Làm Giàu Vhttps://vip.opstream90.com/20260102/21537_fe1af53e/3000k/hls/mixed.m3u8
+#EXTINF:0, Quhttps://s6.kkphimplayer6.com/20260129/HDz8Fu0F/3500kb/hls/index.m3u8
+#EXTINF:0, Thttps://rumble.com/hls-vod/72x1ns/playlist.m3u8
+#EXTINF:0, Hùng Long Phong Bá Phhttps://rumble.com/hls-vod/73gr0i/playlist.m3u8
+#EXTINF:0, Hùng Long Phong Bá Phhttps://rumble.com/hls-vod/73k35o/playlist.m3u8
+#EXTINF:0, Hùng Long Phong Bá Phhttps://rumble.com/hls-vod/73os1q/playlist.m3u8
+#EXTINF:0, Hùng Long Phong Bá Phhttps://rumble.com/hls-vod/73s4u6/playlist.m3u8
+#EXTINF:0, Hùng Long Phong Bá Phhttps://rumble.com/hls-vod/73txdq/playlist.m3u8
+#EXTINF:0, Hùng Long Phong Bá Phhttps://rumble.com/hls-vod/73vrdu/playlist.m3u8
+#EXTINF:0, Thhttps://rumble.com/hls-vod/745t9a/playlist.m3u8
+#EXTINF:0, Tay Anh Gihttps://vip.opstream90.com/20260102/21538_3a9ba451/3000k/hls/mixed.m3u8
+#EXTINF:0, Truy Tìm Long Diên Hhttps://rumble.com/hls-vod/74h9mw/playlist.m3u8
+#EXTINF:0, Út Lan: Oán Linh Gihttps://vip.opstream90.com/20260213/24963_b4f6926d/3000k/hls/mixed.m3u8
+#EXTINF:0, Khhttps://s6.kkphimplayer6.com/20260118/tdyKqxYZ/3500kb/hls/index.m3u8
+#EXTINF:0, Thiên https://s6.kkphimplayer6.com/20260320/02bq9QLy/3500kb/hls/index.m3u8
+#EXTINF:0, Chttps://s6.kkphimplayer6.com/20260403/6UwV8LAv/3500kb/hls/index.m3u8
+#EXTINF:0, Nhà Mình https://vip.opstream90.com/20260502/30774_da58e2e4/3000k/hls/mixed.m3u8
+#EXTINF:0, Cuhttps://v7.kkphimplayer7.com/20260502/89qXv3Fa/3500kb/hls/index.m3u8
+#EXTINF:0, Cuhttps://v7.kkphimplayer7.com/20260503/Lp2p18eb/3500kb/hls/index.m3u8
+#EXTINF:0, Cuhttps://v7.kkphimplayer7.com/20260504/9JB48ezG/3500kb/hls/index.m3u8
+#EXTINF:0, Cuhttps://v7.kkphimplayer7.com/20260504/xNE4czZl/3500kb/hls/index.m3u8
+#EXTINF:0, Cuhttps://v7.kkphimplayer7.com/20260505/6REaXK8f/3500kb/hls/index.m3u8
+#EXTINF:0, Nhà Hai Chhttps://v7.kkphimplayer7.com/20260505/YnFXHB6A/3500kb/hls/index.m3u8
+#EXTINF:0, Thhttps://v7.kkphimplayer7.com/20260531/mazEQT6f/3500kb/hls/index.m3u8
+#EXTINF:0, Oshi No Ko Phhttps://rumble.com/hls-vod/72av32/playlist.m3u8
+#EXTINF:0, Oshi No Ko Phhttps://rumble.com/hls-vod/72nhy6/playlist.m3u8
+#EXTINF:0, Oshi No Ko Phhttps://rumble.com/hls-vod/73bg84/playlist.m3u8
+#EXTINF:0, Oshi No Ko Phhttps://rumble.com/hls-vod/73gpe4/playlist.m3u8
+#EXTINF:0, Oshi No Ko Phhttps://rumble.com/hls-vod/73uq6q/playlist.m3u8
+#EXTINF:0, Oshi No Ko Phhttps://vip.opstream90.com/20260219/25424_5534491f/3000k/hls/mixed.m3u8
+#EXTINF:0, Oshi No Ko Phhttps://rumble.com/hls-vod/74da00/playlist.m3u8
+#EXTINF:0, Oshi No Ko Phhttps://vip.opstream90.com/20260305/26504_404d52bf/3000k/hls/mixed.m3u8
+#EXTINF:0, Oshi No Ko Phhttps://vip.opstream90.com/20260312/26990_72417e4a/3000k/hls/mixed.m3u8
+#EXTINF:0, Oshi No Ko Phhttps://rumble.com/hls-vod/757w6u/playlist.m3u8
+#EXTINF:0, Oshi No Ko Phhttps://rumble.com/hls-vod/75uhgc/playlist.m3u8
+#EXTINF:83, TV360+1
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=2554
+#EXTINF:29, TV360+2
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=1
+#EXTINF:29, TV360+3
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=148
+#EXTINF:0, TV360+4
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=2458
+#EXTINF:55, TV360+5
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9867
+#EXTINF:32, TV360+6
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9868
+#EXTINF:32, TV360+7
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9869
+#EXTINF:30, TV360+8
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9870
+#EXTINF:30, TV360+9
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9887
+#EXTINF:30, TV360+10
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9957
+#EXTINF:30, TV360+11
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9958
+#EXTINF:0, TV360+12
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=10001
+#EXTINF:0, TV360 Promo
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9904
+#EXTINF:0, TV360 Livestream
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9888
+#EXTINF:1032, 360 Phim Vi#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9902
+#EXTINF:6440, 360 Phim Âu M#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9903
+#EXTINF:0, 360 Ho#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9934
+#EXTINF:3600, S#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/livesnv2/ONSPORT1/manifest.mpd
+#EXTINF:3602, S#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/livesnv2/ONSPORT2/manifest.mpd
+#EXTINF:3600, S#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/livesnv2/ONSPORT3/manifest.mpd
+#EXTINF:0, S#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/livesnv2/ONSPORT4/manifest.mpd
+#EXTINF:0, S#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/livesnv2/ONSPORT5/manifest.mpd
+#EXTINF:0, S#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/livesnv2/ONSPORT6/manifest.mpd
+#EXTINF:0, S#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/livesnv2/ONSPORT7/manifest.mpd
+#EXTINF:0, S#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/livesnv2/ONSPORT8/manifest.mpd
+#EXTINF:0, S#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/livesnv2/ONSPORT9/manifest.mpd
+#EXTINF:0, S#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/livesnv2/ONSPORT10/manifest.mpd
+#EXTINF:0, Shttps://liveh34byt.vtvprime.vn/hls/SKSS1/04.m3u8
+#EXTINF:0, Shttps://liveh34byt.vtvprime.vn/hls/SKSS2/04.m3u8
+#EXTINF:0, Shttps://liveh34byt.vtvprime.vn/hls/SKSS3/04.m3u8
+#EXTINF:0, Shttps://liveh34byt.vtvprime.vn/hls/SKSS4/04.m3u8
+#EXTINF:0, Shttps://liveh34byt.vtvprime.vn/hls/SKSS5/04.m3u8
+#EXTINF:0, Shttps://liveh34byt.vtvprime.vn/hls/SKSS6/04.m3u8
+#EXTINF:15, VTV1
+#EXTVLCOPT:http-user-agent=cvmedia/1.0.0
+https://live.fptplay53.net/live/media/vtv1/live247-hls-avc/vtv1-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:15, VTV2
+https://live.fptplay53.net/live/media/vtv2/live247-hls-avc/vtv2-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:13, VTV3
+https://live-a.fptplay53.net/live/media/vtv3/live247-hls-avc/vtv3-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:13, VTV4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://live.fptplay53.net/live/media/vtv4/live247-hls-avc/vtv4-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:0, Vietnam Today
+https://live.fptplay53.net/fnxhd1/vntoday_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, VTV5
+#EXTVLCOPT:http-user-agent=cvmedia/1.1.0
+https://live.fptplay53.net/live/media/vtv5/live247-hls-avc/vtv5-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:0, VTV5 Tây Nam B#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36 Edg/113.0.1774.57
+https://live.fptplay53.net/live/media/vtv5tnb/live-hls-avc/vtv5tnb-avc1_4000000=10000-mp4a_131600=20000.m3u8
+#EXTINF:0, VTV5 Tây Nguyên
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36 Edg/113.0.1774.57
+https://live.fptplay53.net/fnxhd1/vtv5taynguyen_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, VTV6
+https://live-a.fptplay53.net/live/media/vtv6/live247-hls-avc/vtv6-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:0, VTV7
+https://live.fptplay53.net/live/media/vtv7/live247-hls-avc/vtv7-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:0, VTV8
+https://live.fptplay53.net/epzhd1/vtv8hd_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, VTV9
+https://live.fptplay53.net/live/media/vtv9/live247-hls-avc/vtv9-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:0, VTV10
+https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/vtv10-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:0, ON Vie Gihttps://vpsttt.vietanhtv.top/tv360/tv360.php?id=180
+#EXTINF:0, ON Phim Vihttps://vpsttt.vietanhtv.top/tv360/tv360.php?id=175
+#EXTINF:0, On Movies - You TV
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=181
+#EXTINF:0, ON E- Channel
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=182
+#EXTINF:0, On O2TV
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=136
+#EXTINF:0, On BiBi
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=178
+#EXTINF:0, ON Info TV
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=189
+#EXTINF:0, ON Cine
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=176
+#EXTINF:0, ON Style TV
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=184
+#EXTINF:0, On Music
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=185
+#EXTINF:0, ON TRENDING TV
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=186
+#EXTINF:0, ON Vie Dramas
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=177
+#EXTINF:0, ON V Family
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=187
+#EXTINF:0, On Kids
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=179
+#EXTINF:0, On Life
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=188
+#EXTINF:0, On Golf
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=169
+#EXTINF:0, SCTV1
+https://hoiquan.dpdns.org/VTVGo/?sctv1
+#EXTINF:0, SCTV2 - TODAY TV
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=201
+#EXTINF:0, SCTV3
+https://hoiquan.dpdns.org/VTVGo/?sctv3
+#EXTINF:0, SCTV4
+https://hoiquan.dpdns.org/VTVGo/?sctv4
+#EXTINF:0, SCTV5
+https://hoiquan.dpdns.org/VTVGo/?sctv5
+#EXTINF:0, SCTV6
+#EXTVLCOPT:http-user-agent=VThanhTivi
+https://live.fptplay53.net/epzhd2/film360_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, SCTV7
+https://hoiquan.dpdns.org/VTVGo/?sctv7
+#EXTINF:0, SCTV8
+https://hoiquan.dpdns.org/VTVGo/?sctv8
+#EXTINF:0, SCTV9
+https://hoiquan.dpdns.org/VTVGo/?sctv9
+#EXTINF:0, SCTV10
+https://hoiquan.dpdns.org/VTVGo/?sctv10
+#EXTINF:0, SCTV11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://liveh34.vtvprime.vn/hls/SCTV11/03.m3u8
+#EXTINF:0, SCTV12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://liveh34.vtvprime.vn/hls/SCTV12/03.m3u8
+#EXTINF:0, SCTV13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://liveh34.vtvprime.vn/hls/SCTV13/03.m3u8
+#EXTINF:0, SCTV14
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://liveh34.vtvprime.vn/hls/SCTV14/03.m3u8
+#EXTINF:0, SCTV16
+https://liveh34.vtvprime.vn/hls/SCTV16/04.m3u8
+#EXTINF:0, SCTV18
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://liveh34.seenow.vn/hls/SCTV18/03.m3u8
+#EXTINF:0, SCTV19
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://liveh34.vtvprime.vn/hls/SCTV19/03.m3u8
+#EXTINF:0, SCTV20
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://liveh34.vtvprime.vn/hls/SCTV20/03.m3u8
+#EXTINF:0, SCTV21 - Vi#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://liveh34.vtvprime.vn/hls/SCTV21/03.m3u8
+#EXTINF:0,:SCTV22
+https://liveh34.vtvprime.vn/hls/SCTV22/04.m3u8
+#EXTINF:0, SCTV Phim T#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://liveh12.vtvprime.vn/hls/SCTVPHIM/03.m3u8
+#EXTINF:0, Box Movie 1
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/mean/BM1/manifest.mpd
+#EXTINF:0, Hollywood Classics
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/mean/HC/manifest.mpd
+#EXTINF:0, Box Hits
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/mean/BOXHIT/manifest.mpd
+#EXTINF:0, Music Box
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/livesnv2/MUSICBOX/manifest.mpd
+#EXTINF:0, Woman
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://livevlisctcdnw.seenow.vn/mean/WO/manifest.mpd
+#EXTINF:0, HTV1 - https://vpsttt.vietanhtv.top/tv360/tv360.php?id=190
+#EXTINF:0, HTV2 - Vie Channel
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=191
+#EXTINF:0, HTV3 - https://vpsttt.vietanhtv.top/tv360/tv360.php?id=192
+#EXTINF:0, HTV4 - https://vpsttt.vietanhtv.top/tv360/tv360.php?id=9
+#EXTINF:0, HTV5 - B Channel
+https://vpsttt.vietanhtv.top/tv360/tv360.php?id=151
+#EXTINF:0, HTV7 - https://live.fptplay53.net/live/media/htv7/live247-hls-avc/htv7-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:0, HTV9 - https://live-a.fptplay53.net/live/media/htv9/live247-hls-avc/htv9-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:0, HTV Thhttps://live.fptplay53.net/live/media/htvthethao/live247-hls-avc/htvthethao-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:0, HTVC Thuhttps://live.fptplay53.net/epzhd1/htvcthuanviethd_vhls.smil/chunklist.m3u8
+#EXTINF:0, HTVC Gia https://live.fptplay53.net/epzhd1/htvcgiadinh_vhls.smil/chunklist.m3u8
+#EXTINF:0, HTVC Phhttps://live.fptplay53.net/epzhd1/htvcphunu_vhls.smil/chunklist.m3u8
+#EXTINF:0, HTVC Du lhttps://live.fptplay53.net/epzhd1/htvcdulich_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, HTVC Ca nhhttps://live.fptplay53.net/epzhd1/htvcmusic_vhls.smil/chunklist.m3u8
+#EXTINF:0, ANTV HD
+https://live.fptplay53.net/fnxhd2/anninhtv_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, QPVN HD
+https://live.fptplay53.net/fnxhd2/quocphongvnhd_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, DRT HD - Báo và PTTH https://vpsttt.vietanhtv.top/tv360/tv360.php?id=51
+#EXTINF:0, THP HD - Báo và PTTH Hhttps://sgclient.duckdns.org/source/tv360.m3u8?id=60
+#EXTINF:0, THP3 - Báo và PTTH H#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://sgclient.duckdns.org/source/tv360.m3u8?id=59
+#EXTINF:0, Chttps://sgclient.duckdns.org/source/tv360.m3u8?id=47
+#EXTINF:0, Chttps://sgclient.duckdns.org/source/tv360.m3u8?id=61
+#EXTINF:0, C#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://sgclient.duckdns.org/source/tv360.m3u8?id=84
+#EXTINF:0, STV HD - Báo và PTTH S#EXTVLCOPT:http-user-agent=VThanhTivi
+https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
+#EXTINF:0, PTV HD - Báo và PTTH Phú Thhttps://sgclient.duckdns.org/source/tv360.m3u8?id=77
+#EXTINF:0, https://sgclient.duckdns.org/source/tv360.m3u8?id=53
+#EXTINF:0, https://sgclient.duckdns.org/source/tv360.m3u8?id=255
+#EXTINF:0, https://sgclient.duckdns.org/source/vieon.m3u8?id=dongnai3
+#EXTINF:0, H1 - Báo và PTTH Hà Nhttps://live.fptplay53.net/fnxhd2/hanoitv1_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, H2 - Báo và PTTH Hà Nhttps://live.fptplay53.net/fnxhd1/hntv2_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, TTV HD - Báo và PTTH Thanh Hóa
+https://sgclient.duckdns.org/source/tv360.m3u8?id=89
+#EXTINF:0, QTV1 HD - Báo và PTTH Quhttps://live.baoquangninh.vn/qtvlive/tv1live.m3u8
+#EXTINF:0, QTV3 HD - Báo và PTTH Quhttps://live.baoquangninh.vn/qtvlive/tv3live.m3u8
+#EXTINF:0, THVL1 - Báo và PTTH V#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://live.fptplay53.net/epzch2/vinhlong1_abr.smil/chunklist_b4200000.m3u8
+#EXTINF:0, THVL2 - Báo và PTTH V#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://live.fptplay53.net/epzhd2/vinhlong2_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, THVL3 - Báo và PTTH V#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://live.fptplay53.net/epzhd2/vinhlong3_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, THVL4 - Báo và PTTH V#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://live.fptplay53.net/epzhd2/vinhlong4hd_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, THVL5 - Báo và PTTH V#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://sgclient.duckdns.org/source/tv360.m3u8?id=91
+#EXTINF:0, ATV2 | Báo và PTTH An Giang
+https://sgclient.duckdns.org/source/tv360.m3u8?id=35
+#EXTINF:0, NBTV - Báo và PTTH Ninh Bình
+https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/chunklist.m3u8
+#EXTINF:0, NTV - Báo và PTTH Nghhttps://sgclient.duckdns.org/source/tv360.m3u8?id=74
+#EXTINF:0, CTV HD - Báo và PTTH Cà Mau
+https://sgclient.duckdns.org/source/tv360.m3u8?id=46
+#EXTINF:0, GTV - Báo và PTTH Gia Lai
+https://sgclient.duckdns.org/source/tv360.m3u8?id=55
+#EXTINF:0, KTV HD - Báo và PTTH Khánh Hòa
+https://sgclient.duckdns.org/source/tv360.m3u8?id=65
+#EXTINF:0, Huhttps://live.huetv.com.vn/TRT-Online/chunklist.m3u8
+#EXTINF:0, Tây Ninh TV - Báo và PTTH Tây Ninh
+https://sgclient.duckdns.org/source/tv360.m3u8?id=72
+#EXTINF:0, THhttps://live.fptplay53.net/epzsd1/dongthap_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, THhttps://live.fptplay53.net/epzsd1/dongthaphd_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, LTV2 HD - Báo và PTTH Lâm https://sgclient.duckdns.org/source/tv360.m3u8?id=45
+#EXTINF:0, https://sgclient.duckdns.org/source/tv360.m3u8?id=49
+#EXTINF:0, https://sgclient.duckdns.org/source/tv360.m3u8?id=80
+#EXTINF:0, ATV1 - Báo và PTTH An Giang
+https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8
+#EXTINF:0, ATV3 - Báo và PTTH An Giang
+https://tv.angiangtv.vn/live/kgtv1/kgtv1.m3u8
+#EXTINF:0, LSTV HD - Báo và PTTH Lhttps://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u8
+#EXTINF:0, QTTV - Báo và PTTH Quhttps://sgclient.duckdns.org/source/tv360.m3u8?id=83
+#EXTINF:0, BHTTV - Báo và PTTH Hà Thttps://sgclient.duckdns.org/source/tv360.m3u8?id=58
+#EXTINF:0, BTV - Báo và PTTH Bhttps://sgclient.duckdns.org/source/tv360.m3u8?id=39
+#EXTINF:0, CRTV HD - Báo Cao Bhttps://sgclient.duckdns.org/source/tv360.m3u8?id=48
+#EXTINF:0, HYTV HD - Báo và PTTH Hhttps://sgclient.duckdns.org/source/tv360.m3u8?id=64
+#EXTINF:0, LTV - Báo Lai Châu
+https://sgclient.duckdns.org/source/tv360.m3u8?id=68
+#EXTINF:0, KTV1 HD - Báo và PTTH Khánh Hòa
+https://sgclient.duckdns.org/source/tv360.m3u8?id=76
+#EXTINF:0, QNgTV1 - Báo và PTTH Qu#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://sgclient.duckdns.org/source/tv360.m3u8?id=81
+#EXTINF:0, QNgTV2 - Báo và PTTH Quhttps://sgclient.duckdns.org/source/vieon.m3u8?id=quangngai2
+#EXTINF:0, TTV HD - Báo và PTTH Tuyên Quang
+https://sgclient.duckdns.org/source/tv360.m3u8?id=92
+#EXTINF:0, TN - Báo và PTTH Thái Nguyên
+https://sgclient.duckdns.org/source/tv360.m3u8?id=88
+#EXTINF:0, https://sgclient.duckdns.org/source/tv360.m3u8?id=52
+#EXTINF:0, THLC HD - Báo và PTTH Lào Cai
+https://sgclient.duckdns.org/source/tv360.m3u8?id=71
+#EXTINF:0, LTV1 HD - Báo và PTTH Lâm https://sgclient.duckdns.org/source/tv360.m3u8?id=69
+#EXTINF:0, HiTV
+https://sgclient.duckdns.org/source/tv360.m3u8?id=32
+#EXTINF:0, YouTV
+https://sgclient.duckdns.org/source/tv360.m3u8?id=31
+#EXTINF:0, HBO
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd
+#EXTINF:0, Asian Food Network
+#EXTVLCOPT:http-user-agent=VThanhTivi
+https://live.fptplay53.net/fnxhd2/afchd_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, Cinemax HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/max.smil/manifest.mpd
+#EXTINF:0, Cinema World
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/cinemaworld.smil/manifest.mpd
+#EXTINF:0, Cartoonito
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/boomerang.smil/manifest.mpd
+#EXTINF:0, Cartoon Network HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/cn.smil/manifest.mpd
+#EXTINF:0, BabyTV
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=960054&extension=ts&play_token=qpvBSWKfyz
+#EXTINF:0, Dreamworks
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/dreamwork.smil/manifest.mpd
+#EXTINF:0, BBC Earth
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/bbcearth.smil/manifest.mpd
+#EXTINF:0, BBC Lifestyle
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s7770.cdn.mytvnet.vn/pkg20/live_dzones/bbclifestyle.smil/manifest.mpd
+#EXTINF:0, BBC Cbeebies
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/cbb.smil/manifest.mpd
+#EXTINF:0, BBC World News
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/bbcworldnews.smil/manifest.mpd
+#EXTINF:0, Arirang
+https://live.fptplay53.net/fnxhd1/airanghd_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, Bloomberg
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/bloomberg.smil/manifest.mpd
+#EXTINF:0, CNBC
+https://live.fptplay53.net/fnxhd1/cnbchd_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, CNN
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/cnn.smil/manifest.mpd
+#EXTINF:0, CNA
+https://sgclient.duckdns.org/source/tv360.m3u8?id=112
+#EXTINF:0, CGTN
+https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
+#EXTINF:0, CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+#EXTINF:0, TV5Monde
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://sgclient.duckdns.org/source/tv360.m3u8?id=9852
+#EXTINF:0, DW
+#EXTVLCOPT:http-user-agent=VThanhTivi
+https://sgclient.duckdns.org/source/tv360.m3u8?id=109
+#EXTINF:0, Da Vinci HD
+#EXTVLCOPT:http-user-agent=VThanhTivi
+https://live.fptplay53.net/fnxhd2/davincihd_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, France 24
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:0, KBS World
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://sgclient.duckdns.org/source/tv360.m3u8?id=213
+#EXTINF:0, NHK World
+https://live.fptplay53.net/fnxhd2/nhkworld_vhls.smil/chunklist_b5000000.m3u8%20
+#EXTINF:0, Al Jazeera English
+https://live-hls-web-aje-gcp.thehlive.com/AJE/01.m3u8
+#EXTINF:0, TRT World
+https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:0, Animal Planet
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ap.smil/manifest.mpd
+#EXTINF:0, Discovery
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s7770.cdn.mytvnet.vn/pkg20/live_dzones/dsc.smil/manifest.mpd
+#EXTINF:0, Discovery Asia
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/dscasia.smil/manifest.mpd
+#EXTINF:0, AXN HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/axn.smil/manifest.mpd
+#EXTINF:0, Outdoor Channel
+#EXTVLCOPT:http-user-agent=VThanhTivi
+https://live.fptplay53.net/epzhd2/outdoorfhd_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, History HD
+https://sgclient.duckdns.org/source/tv360.m3u8?id=9856
+#EXTINF:0, DMAX
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/dmax.smil/manifest.mpd
+#EXTINF:0, ABC Australia
+#EXTVLCOPT:http-user-agent=VThanhTivi
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s935.cdn.mytvnet.vn/pkg20/live_dzones/aplus.smil/manifest.mpd
+#EXTINF:0, Fashion TV
+#EXTVLCOPT:http-user-agent=VThanhTivi
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ftv.smil/manifest.mpd
+#EXTINF:0, KIX HD
+#EXTVLCOPT:http-user-agent=VThanhTivi
+https://live.fptplay53.net/fnxhd2/kixhd_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:0, TLC
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s129135.cdn.mytvnet.vn/pkg20/live_dzones/tlc.smil/manifest.mpd
+#EXTINF:0, Warner TV
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/wtv.smil/manifest.mpd
+#EXTINF:0, Filmbox
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:3F:0C:96&stream=1084668&extension=ts&play_token=onuPSPIV6o
+#EXTINF:0, HGTV
+https://liveh34.vtvprime.vn/hls/HGTV/03.m3u8
+#EXTINF:0, VOV1
+https://audio-lss.vov.vn/han/live/vov1/audio/haudio-eng.m3u8
+#EXTINF:0, VOV2
+https://audio-lss.vov.vn/han/live/vov2/audio/haudio-eng.m3u8
+#EXTINF:0, VOV3
+https://audio-lss.vov.vn/han/live/vov3/audio/haudio-eng.m3u8
+#EXTINF:0, VOV5
+https://str.vov.gov.vn/vovlive/vov5.sdp_aac/playlist.m3u8
+#EXTINF:0, VOV Giao thông Hà Nhttps://str.vov.gov.vn/vovlive/vovGTHN.sdp_aac/chunklist_w601606653.m3u8
+#EXTINF:0, VOV Giao thông Hhttps://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/chunklist_w1213978008.m3u8
+#EXTINF:0, VOH FM 99.9Mhz
+https://sgclient.duckdns.org/source/tv360.m3u8?id=10037
+#EXTINF:0, VOH FM 95.6Mhz
+https://sgclient.duckdns.org/source/tv360.m3u8?id=10039
+#EXTINF:0, VOH FM 87.7Mhz
+https://sgclient.duckdns.org/source/tv360.m3u8?id=10038
+#EXTINF:0, VOH AM 610Khz
+https://sgclient.duckdns.org/source/tv360.m3u8?id=10036
+#EXTINF:0, VOH FM 92 - 92.5 MHz
+https://strm.voh.com.vn/radio/StreamCH5/chunklist_w613167886.m3u8
+#EXTINF:0, Bhttps://live.mediatech.vn/live/285acd5e43b501e4c21b0af4e55810625c8/chunklist.m3u8
+#EXTINF:0, Cà Mau
+http://tv.ctvcamau.vn/live/radio/radio.m3u8
+#EXTINF:0, Chttps://live.canthotv.vn/live/radio/chunklist_w1780522487.m3u8
+#EXTINF:0, Chttps://live.canthotv.vn/live/radiocs2/chunklist_w790093430.m3u8
+#EXTINF:0, https://live.mediatech.vn/live/2858a998b1c7fbf4522accd5554588ceae3/chunklist.m3u8
+#EXTINF:0, https://cdn.drt.vn/live/285054c4567dea54b3fb14bfd60d61230b5/chunklist.m3u8
+#EXTINF:0, http://118.107.85.5:1935/radio/dongnai_aac/playlist.m3u8
+#EXTINF:0, https://64d0d74b76158.streamlock.net/THDTR/thdtradio/chunklist.m3u8
+#EXTINF:0, Hà Nhttps://sgclient.duckdns.org/source/tv360.m3u8?id=9905
+#EXTINF:0, Hà Nhttps://sgclient.duckdns.org/source/tv360.m3u8?id=9906
+#EXTINF:0, Hà Thttps://wse.hatinhtv.net/radio/voht/playlist.m3u8
+#EXTINF:0, Hhttps://live.mediatech.vn/live/285b6e443bc30734725a940da8b0629655b/chunklist.m3u8
+#EXTINF:0, An Giang FM 99 - 4 Mhz
+#EXTVLCOPT:http-user-agent=VThanhTivi
+https://tv.angiangtv.vn/live/kgaudio/kgaudio.m3u8
+#EXTINF:0, An Giang FM 93.1 Mhz
+https://tv.angiangtv.vn/live/kgtv3/kgtv3.m3u8
+#EXTINF:0, Lâm http://118.107.85.4:1935/radio/lamdong_aac/playlist.m3u8
+#EXTINF:0, Lhttp://103.90.220.236/lstvlive/radio-transmux.m3u8
+#EXTINF:0, Nghhttps://live.truyenhinhnghean.vn/hls/na2/index.m3u8
+#EXTINF:0, Ninh Bình
+https://live.mediatech.vn/live/285391a08f01f83458793b293c5e9517265/chunklist.m3u8
+#EXTINF:0, QNR1 - Quhttp://103.90.220.236/qtvlive/qnr1.m3u8
+#EXTINF:0, QNR2 - Quhttp://103.90.220.236/qtvlive/qnr2.m3u8
+#EXTINF:0, Shttp://103.90.220.236/sltvlive/radio-transmux.m3u8
+#EXTINF:0, Thhttp://trtlive.f77de468.cdnviet.com/Radio-online/playlist.m3u8
+#EXTINF:0, Thái Nguyên
+http://media.mediatech.vn:1935/tntvlive/tnra/chunklist.m3u8
+#EXTINF:0, Tây Ninh
+http://202.43.109.142:1935/radio11/tnradio/chunklist.m3u8
+#EXTINF:0, M Radio Vihttps://stream.zeno.fm/4q7y9hvkp2zuv
+#EXTINF:0, Chttps://stream.zeno.fm/0trm6wrnga0uv
+#EXTINF:0, Radio Nhhttps://stream.zeno.fm/x2z45v7d84zuv
+#EXTINF:0, Radio DJ
+https://stream.zeno.fm/ehbutdfccm0uv
+#EXTINF:0, Radio Phhttps://stream.zeno.fm/8456uy0bcm0uv
+#EXTINF:0, Radio Nhhttps://stream.zeno.fm/a2dbs2tq1p8uv
+#EXTINF:0,CNN (SV2)
+https://chunks.tunein.com/live/newsfree/cnnfree/1213329/4ee8d54fa2e742f9a3a8f0d28abf5a10/aac_adts/96k/pri-aac_adts96-1712849145-5990-15247.aac
+#EXTINF:0, Heart FM UK
+https://media-ssl.musicradio.com/HeartUK
+#EXTINF:0, Capital Radio UK
+https://media-ssl.musicradio.com/CapitalUK
+#EXTINF:0,Virgin Media Three
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://d3n2r2x6pixas4.cloudfront.net/out/v1/426d7a9e942b4f64917d66940bd3b147/index.mpd
+#EXTINF:0,Virgin Media Four
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://d1o5wc5bjvzqoa.cloudfront.net/out/v1/bb744b243afb44eabcc56d002c36cafd/index.mpd
+#EXTINF:0, CJB SBS
+http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+#EXTINF:0, TJB SBS
+http://1.245.74.5:1935/live/tv/playlist.m3u8
+#EXTINF:0, KBC SBS
+http://119.200.131.11:1935/KBCTV/tv/playlist.m3u8
+#EXTINF:0, UBC SBS
+http://59.23.231.102:1935/live/UBCstream/playlist.m3u8
+#EXTINF:0, KNN SBS
+http://211.220.195.200:1935/live/mp4:KnnTV.sdp/playlist.m3u8
+#EXTINF:0, JTV SBS
+http://61.85.197.53:1935/jtv_live/myStream/chunklist_w1542137203.m3u8
+#EXTINF:0, G1 SBS
+http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:0, MBC
+http://123.254.72.24:1935/tvlive/livestream2/playlist.m3u8
+#EXTINF:0, MBC Andong
+http://andong.webcasting.co.kr/live/mbc/playlist.m3u8
+#EXTINF:0, MBC Busan
+https://stream.bsmbc.com/livetv/BusanMBC_TV_onairstream/playlist.m3u8
+#EXTINF:0, MBC Chuncheon
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:0, MBC Chungbuk
+http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:0, MBC Daegu
+https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
+#EXTINF:0, MBC Jeju
+https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
+#EXTINF:0, MBC Mokpo
+http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
+#EXTINF:0, MBC Ulsan
+https://5ddfd163bd00d.streamlock.net/nHDTV/nHDTV/playlist.m3u8
+#EXTINF:0, MBC Yeosu
+https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
+#EXTINF:0, EBS1
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+#EXTINF:0, EBS2
+https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:0, EBS E
+https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:0, EBS Kids
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:0, EBS+1
+https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+#EXTINF:0, EBS+2
+https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+#EXTINF:0, TV Chosun
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
+http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
+#EXTINF:0, TV Chosun 2
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
+http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
+#EXTINF:0, TVN
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv
+http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
+#EXTINF:0, CCTV1
+http://mag.1da.tv:2095/play/live.php?mac=00:1A:79:5F:53:FA&stream=426912&extension=ts&play_token=7Dy1OBLUCx
+#EXTINF:0, CCTV2
+http://mag.1da.tv:2095/play/live.php?mac=00:1A:79:5F:53:FA&stream=426913&extension=ts&play_token=RJ0fZcMDgB
+#EXTINF:0, CCTV3
+http://mag.1da.tv:2095/play/live.php?mac=00:1A:79:5F:53:FA&stream=426914&extension=ts&play_token=Ft1hc8SBZD
+#EXTINF:0, CCTV4
+http://mag.1da.tv:2095/play/live.php?mac=00:1A:79:5F:53:FA&stream=426915&extension=ts&play_token=dWa8hyDPKN
+#EXTINF:0, CCTV5
+http://mag.1da.tv:2095/play/live.php?mac=00:1A:79:5F:53:FA&stream=426916&extension=ts&play_token=TK30UbkEcV
+#EXTINF:0, CCTV5+
+http://omnix.cn:4000/udp/225.1.8.20:8004
+#EXTINF:0, CCTV6
+http://mag.1da.tv:2095/play/live.php?mac=00:1A:79:5F:53:FA&stream=426917&extension=ts&play_token=uq54xOYACl
+#EXTINF:0, CCTV7
+http://112.123.206.32:808/hls/8/index.m3u8
+#EXTINF:0, CCTV8 
+http://112.123.206.32:808/hls/9/index.m3u8
+#EXTINF:0, CCTV9
+http://112.123.206.32:808/hls/10/index.m3u8
+#EXTINF:0, CCTV10
+http://jxcbn.ws-cdn.gitv.tv/hls/CCTV10HD/index.m3u8?gMac=unknown&livodToken=fabd3816e5335ddba8d1d88c9536a13c2675337479957dee07e669564a88f4e7_1720504638_604800&fromCDN=ws
+#EXTINF:0,h_550/cctv11_logo_by_amazingtoludada3000_dew5uz3-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTUwIiwicGF0aCI6IlwvZlwvZWNkNTEyNjMtYmIwZi00NDY1LWFmODYtZjdlZDI1ZTU4ZTcwXC9kZXc1dXozLTBkM2YzY2FhLTdhYzItNGM5ZC1hYWY1LThhYTZhYmMzM2Y0Yi5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.8ug6Sn5aUfjIJREthEuWeK0cIMretxYjCpnyiH0U2BM" -  CCTV11
+http://jxcbn.ws-cdn.gitv.tv/hls/CCTV11HD/index.m3u8?gMac=unknown&livodToken=0034ae2fe24df5a14eb68b5de40ac5b36ab49542913cb5b015ae64ff49312f97_1720504669_604800&fromCDN=ws
+#EXTINF:0, CCTV12
+http://jxcbn.ws-cdn.gitv.tv/hls/CCTV12HD/index.m3u8?gMac=unknown&livodToken=2c98acaa80392eb7cfc5167a9a71482882518255259852ee6387715d5104fd23_1720504686_604800&fromCDN=ws
+#EXTINF:0, CCTV13
+http://112.123.206.32:808/hls/14/index.m3u8
+#EXTINF:0, CCTV14
+http://jxcbn.ws-cdn.gitv.tv/hls/CCTV14HD/index.m3u8?gMac=unknown&livodToken=0d96180497a13efbadc909954e682aae4e63affa0ef1823b5c6dc5a73b461db4_1720504729_604800&fromCDN=ws
+#EXTINF:0, CCTV15
+http://jxcbn.ws-cdn.gitv.tv/hls/CCTV15/index.m3u8?gMac=unknown&livodToken=bde6e809b30a2e9d5be77b50b95f7634e4524e2a06f94bbcec4356d0f5b54ae3_1720508275_604800&fromCDN=ws
+#EXTINF:0, CCTV16
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
+#EXTINF:0, CCTV17
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8
+#EXTINF:0, CCTV4K
+https://stream1.freetv.fun/3171fa435d942f1b7fa6ec05780f8def6705a20b23dc5bd6a43be7f63f6dd781.m3u8
+#EXTINF:0, CCTV8K
+https://epg.pw/stream/51549059a33a0dc4ac8d112ebbe3b1df956d95319a9ee54b6ca449c464893da5.m3u8
+#EXTINF:0, PPTV36
+https://cdn6.goprimetime.info/feed/eI5rczhSQpWBcgOtqRLNWw/chpptvhd3/index.m3u8
+#EXTINF:0, MONO 29
+https://cdn6.goprimetime.info/feed/eI5rczhSQpWBcgOtqRLNWw/chmono293/index.m3u8
+#EXTINF:0, Thairath TV 32
+http://ch-4k-top.org:80/play/live.php?mac=00:1A:79:7a:39:a6&stream=1776225&extension=ts&play_token=TGCPfAlA9v
+#EXTINF:0, Ramsey HangMeas Melody UHD
+http://abclive.malisresidences.com:1935/hmmel/_definst_/smil:hmmel.smil/playlist.m3u8
